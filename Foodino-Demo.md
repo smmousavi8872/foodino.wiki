@@ -7,7 +7,7 @@
 ## Shopping Basket
 <a href="https://ibb.co/S3qt6Y1"><img src="https://i.ibb.co/P6BcrXb/Screenshot-20200513-051356-Foodino.jpg" alt="Screenshot-20200513-051356-Foodino" border="0" width = "50%" height = "50%"></a> </br>
 ## Category List
-<a href="https://ibb.co/p1JMX8n"><img src="https://i.ibb.co/NFZJYP7/Screenshot-20200513-051410-Foodino.jpg" alt="Screenshot-20200513-051410-Foodino" border="0" width = "50%" height = "50%"></a> </br>
+<a href="https://ibb.co/p1JMX8n"><img src="https://i.ibb.co/NFZJYP7/Screenshot-20200513-051410-Foodino.jpg" alt="Screenshot-20200513-051410-Foodino" border="0" width = "50%" height = "50%"></a>
 ## Map
 <a href="https://ibb.co/x5ZxHnY"><img src="https://i.ibb.co/LpKV5Tr/Screenshot-20200513-051427-Foodino.jpg" alt="Screenshot-20200513-051427-Foodino" border="0" width = "50%" height = "50%"></a> </br> 
 ## Map Search
